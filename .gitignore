@@ -1,0 +1,6 @@
+# The kit (downloaded, not part of the entry) and local work files.
+best-gardening-game-20261201-2200-kit/
+work/
+out/
+node_modules/
+.DS_Store
